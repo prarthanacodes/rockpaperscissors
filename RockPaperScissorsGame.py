@@ -72,6 +72,14 @@ def determining_round_wins(user_choice, computer_choice):
         print("Something is fishy")
 
 
+def rounds(user_input, computer_choice, score):
+    user_input = invalid_user_input(user_input)
+    win_or_lose = determining_round_wins(user_input, computer_choice)
+    if win_or_lose == 1:
+        score += 1
+    print(f"Your current score is: {score}")
+
+
 computer_choice_1 = computer_choice_list[random.randint(0, 2)]
 computer_choice_2 = computer_choice_list[random.randint(0, 2)]
 computer_choice_3 = computer_choice_list[random.randint(0, 2)]
@@ -79,28 +87,19 @@ computer_choice_3 = computer_choice_list[random.randint(0, 2)]
 # Round 1
 user_choice_1 = input("Rock, Paper or Scissors? (r/p/s) ").lower()
 user_choice_1 = invalid_user_input(user_choice_1)
-win_or_lose = determining_round_wins(user_choice_1, computer_choice_1)
-if win_or_lose == 1:
-    score += 1
-print(f"Your current score is: {score}")
+rounds(user_choice_1, computer_choice_1, score)
 
 
 # Round 2
 user_choice_2 = input("Rock, Paper or Scissors? (r/p/s) ").lower()
 user_choice_2 = invalid_user_input(user_choice_2)
-win_or_lose = determining_round_wins(user_choice_2, computer_choice_2)
-if win_or_lose == 1:
-    score += 1
-print(f"Your current score is: {score}")
+rounds(user_choice_2, computer_choice_2, score)
 
 
 # Round 3
 user_choice_3 = input("Rock, Paper or Scissors? (r/p/s) ").lower()
 user_choice_3 = invalid_user_input(user_choice_3)
-win_or_lose = determining_round_wins(user_choice_3, computer_choice_3)
-if win_or_lose == 1:
-    score += 1
-print(f"Your current score is: {score}")
+rounds(user_choice_3, computer_choice_3, score)
 
 # FINAL SCORE!!
 if score >= 2:
