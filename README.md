@@ -7,5 +7,10 @@ This game has the regular rules of rock, paper and scissors. It includes the win
 ## Score:
 I included the score because it was to help me keep track of the wins and also helped me determine who won.
 
-## Conclusion:
-I hope you enjoy this game!
+## Extras:
+I added another file to store all of the manual functions that I used for this game.
+
+
+
+
+I hope you enjoy this!
