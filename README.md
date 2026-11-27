@@ -10,7 +10,8 @@ I included the score because it was to help me keep track of the wins and also h
 ## Extras:
 I added another file to store all of the manual functions that I used for this game.
 
-
-
-
 I hope you enjoy this!
+
+## This is a change
+
+But only on the branch `testing`
